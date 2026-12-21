@@ -1,5 +1,5 @@
-const AUTH_VERSION = "v1"; // パス変更時に変更する
-const PASSWORD_HASH = "7d602bede2310b19d50bc59320ed396906fbcbc1229c4a8bfa1a09751f9419b5";
+const AUTH_VERSION = "v2"; // パス変更時に変更する
+const PASSWORD_HASH = "075cb76c6b2538f421113f4f7e26a19fc76c54923c53f6fb51334cb3bd430c53";
 const EXPIRATION_DAYS = 30;
 
 function showLockScreen() {
